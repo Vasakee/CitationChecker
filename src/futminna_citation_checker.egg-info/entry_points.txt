@@ -1,0 +1,3 @@
+[console_scripts]
+citation-checker = main:main
+futminna-citation-checker = main:main

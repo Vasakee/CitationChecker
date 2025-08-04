@@ -1,0 +1,41 @@
+# Core dependencies
+python-docx>=0.8.11
+pywin32>=306
+
+# Text processing and NLP
+nltk>=3.8.1
+spacy>=3.5.0
+regex>=2023.0.0
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.24.0
+
+# GUI and interface
+tkinter-tooltip>=2.0.0
+PyQt5>=5.15.0
+
+# Testing
+pytest>=7.3.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
+
+# Development tools
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
+
+# Documentation
+sphinx>=6.0.0
+sphinx-rtd-theme>=1.2.0
+
+# Configuration
+pyyaml>=6.0
+configparser>=5.3.0
+
+# Logging
+loguru>=0.7.0
+
+# Utilities
+click>=8.1.0
+rich>=13.0.0
